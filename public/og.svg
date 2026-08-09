@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e16" />
+      <stop offset="1" stop-color="#07090e" />
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8" />
+      <stop offset="1" stop-color="#8b5cf6" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.35" />
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <path d="M120 150 L 190 100" stroke="url(#g)" stroke-width="6" stroke-linecap="round" opacity="0.9" />
+  <rect x="220" y="92" width="14" height="28" rx="3" fill="url(#g)" opacity="0.9" />
+  <text x="90" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc">Daniyal S</text>
+  <text x="92" y="400" font-family="Segoe UI, Arial, sans-serif" font-size="36" fill="url(#g)">Software &amp; Flutter Developer</text>
+  <text x="92" y="460" font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#94a3b8">Mobile · Web · AI-powered applications</text>
+</svg>
